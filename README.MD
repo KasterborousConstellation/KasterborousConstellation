@@ -4,7 +4,12 @@
 </p>
 
 ---
-
+## 👍 What i like 
+- Big numbers 
+- Very small numbers
+- Numbers
+- Compilers
+- Some other things that end in 'ers '
 ## 🧪 What I like building
 
 - **Web apps that people really use (no they don't)**  
