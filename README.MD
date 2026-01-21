@@ -12,7 +12,7 @@
 
 - **Numerical & GPU-heavy experiments**  
   A C project to zoom into the **Mandelbrot fractal**, exporting MP4 via **FFMPEG/avcodec**, with heavy GPU parallelisation in **OpenCL** and explicit CPU↔GPU memory management.  
-  https://github.com/KasterborousConstellation/Mandelbrot-Video
+  -  https://github.com/KasterborousConstellation/Mandelbrot-Video
 
 - **Languages, compilers, and theory**  
   - Trying to get into compilers ...
