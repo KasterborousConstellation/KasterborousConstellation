@@ -1,6 +1,6 @@
 <h1 align="center"></h1>
 <p align="center">
-  Double-degree Maths / CS student in Tours ·  teacher future & researcher · currently learning by building things that may run ...
+  Double-degree Maths / CS student in Tours -  teacher & future researcher - currently learning by building things that may run ...
 </p>
 
 ---
