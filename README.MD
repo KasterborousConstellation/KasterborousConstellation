@@ -39,7 +39,7 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=KasterborousConstellation&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Paul's GitHub stats"
+    alt="Kasterborous's GitHub stats"
   />
 </p>
 
