@@ -18,7 +18,7 @@
   - Trying to get into compilers ...
 
 - **Interactive Java projects**  
-  A Java game that mixes **SQL queries / transactions**, **shaders** for rendering, and procedural content via *Model Synthesis / Wave Function Collapse*.  
+  A Java game that mixes **SQL queries / transactions**, **shaders** for rendering, and procedural content via *Model Synthesis / Wave Function Collapse*.  Yes it exists ! In a private repo ... 
 
 ---
 
